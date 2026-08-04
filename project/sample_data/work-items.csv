@@ -1,0 +1,6 @@
+reference,department,description,amount
+REQ-001,Operations,Prepare fictional monthly summary,1500.00
+REQ-002,Sales,Validate fictional sales records,2750.50
+REQ-003,Operations,Archive fictional input,500.00
+BAD,IT,,wrong
+REQ-002,Sales,Duplicate reference,100.00
