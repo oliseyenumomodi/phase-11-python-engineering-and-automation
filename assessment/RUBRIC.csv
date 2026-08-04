@@ -1,0 +1,8 @@
+Criterion,Weight
+Project architecture and domain model,15
+Input validation and processing,20
+"CLI, reports and spreadsheet output",15
+"HTTP, API and idempotency",15
+Testing and security boundaries,15
+"Packaging, scheduling and operations",10
+Documentation and defence,10

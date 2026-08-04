@@ -1,0 +1,28 @@
+[project]
+name = "business-process-automation-suite"
+version = "1.0.0"
+description = "Fictional business-process automation capstone"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "fastapi>=0.116",
+  "httpx>=0.28",
+  "openpyxl>=3.1",
+  "typer>=0.16",
+  "uvicorn>=0.35",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4",
+]
+
+[project.scripts]
+business-automation = "business_automation.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/business_automation"]

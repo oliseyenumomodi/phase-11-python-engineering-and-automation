@@ -1,0 +1,25 @@
+# Business Process Automation Suite Requirements
+
+- uv-managed Python project;
+- pyproject.toml and lockfile workflow;
+- typed domain model;
+- exact CSV or workbook input contract;
+- row-level validation issues;
+- duplicate detection;
+- deterministic processing;
+- dry-run;
+- JSON and CSV reports;
+- openpyxl workbook;
+- Typer CLI;
+- meaningful exit codes;
+- input hash and audit evidence;
+- archived original input;
+- safe output paths;
+- HTTPX timeout and retry policy;
+- bounded async work;
+- FastAPI health and process endpoints;
+- idempotency key and mismatch detection;
+- standard-library or pytest-compatible tests;
+- packaging and entry point;
+- scheduling, monitoring and recovery runbook;
+- README, case study and oral defence.
